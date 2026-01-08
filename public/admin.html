@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | Aura Agency</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+    
+    <div class="admin-layout">
+        <aside class="sidebar glass-panel">
+            <div class="sidebar-header">
+                <h3>AURA.</h3>
+                <span class="badge">Admin</span>
+            </div>
+            <nav class="sidebar-menu">
+                <button class="active" onclick="showSection('leads')">
+                    <span class="icon">👥</span> Leads
+                </button>
+                <button onclick="showSection('models')">
+                    <span class="icon">✨</span> Modelos
+                </button>
+                <div class="sidebar-divider"></div>
+                <a href="index.html" class="back-link">
+                    <span class="icon">←</span> Voltar ao Site
+                </a>
+            </nav>
+        </aside>
+
+        <main class="admin-content">
+            <header class="admin-header">
+                <h1>Dashboard</h1>
+                <div class="user-profile">
+                    <div class="avatar">A</div>
+                    <span>Admin</span>
+                </div>
+            </header>
+
+            <section id="leads-section" class="fade-in visible">
+                <div class="section-header">
+                    <h2>Leads Recebidos</h2>
+                    <button class="btn-icon">⬇ Exportar</button>
+                </div>
+                <div class="table-container glass-panel">
+                    <table id="leads-table">
+                        <thead>
+                            <tr>
+                                <th>Data</th>
+                                <th>Nome</th>
+                                <th>Email</th>
+                                <th>Empresa</th>
+                                <th>Mensagem</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Leads injected here -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="models-section" style="display: none;" class="fade-in">
+                <div class="section-header">
+                    <h2>Gerenciar Modelos</h2>
+                </div>
+                
+                <div class="form-container glass-panel" style="margin: 0; max-width: 100%;">
+                    <h3>Adicionar Nova Modelo</h3>
+                    <form id="add-model-form">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div class="form-group">
+                                <label>Nome</label>
+                                <input type="text" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Categoria</label>
+                                <input type="text" name="category" placeholder="Ex: Fashion, Gamer">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Bio</label>
+                            <textarea name="bio" required></textarea>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div class="form-group">
+                                <label>Seguidores</label>
+                                <input type="text" name="followers" placeholder="Ex: 1.2M">
+                            </div>
+                            <div class="form-group">
+                                <label>Engajamento</label>
+                                <input type="text" name="engagement" placeholder="Ex: 4.5%">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>URL da Imagem</label>
+                            <input type="url" name="imageUrl" required placeholder="https://...">
+                        </div>
+                        <button type="submit" class="submit-btn">Adicionar Modelo</button>
+                    </form>
+                </div>
+
+                <h3 style="margin-top: 40px; margin-bottom: 20px;">Modelos Atuais</h3>
+                <div id="admin-models-list" class="gallery-grid">
+                    <!-- Models list for deletion -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/app.js"></script> <!-- Reusing app.js for cursor/theme logic if needed, but mainly admin.js -->
+    <script src="js/admin.js"></script>
+    <script>
+        // Init cursor for admin
+        document.addEventListener('DOMContentLoaded', () => {
+             if(typeof setupCustomCursor === 'function') setupCustomCursor();
+        });
+    </script>
+</body>
+</html>

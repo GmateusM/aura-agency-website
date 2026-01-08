@@ -1,0 +1,46 @@
+{
+    "models": [
+        {
+            "_id": "1",
+            "name": "Aria",
+            "bio": "Digital Supermodel & Fashion Icon",
+            "category": "Fashion",
+            "stats": {
+                "followers": "2.5M",
+                "engagement": "5.8%"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1616776008703-24c5856f9c83?q=80&w=1000&auto=format&fit=crop"
+        },
+        {
+            "_id": "2",
+            "name": "Kael",
+            "bio": "Virtual Musician & Gamer",
+            "category": "Music",
+            "stats": {
+                "followers": "1.8M",
+                "engagement": "7.2%"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=1000&auto=format&fit=crop"
+        },
+        {
+            "_id": "3",
+            "name": "Nova",
+            "bio": "Tech Enthusiast & Futurist",
+            "category": "Tech",
+            "stats": {
+                "followers": "900K",
+                "engagement": "4.5%"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?q=80&w=1000&auto=format&fit=crop"
+        }
+    ],
+    "leads": [
+        {
+            "name": "Test User",
+            "email": "test@example.com",
+            "message": "Hello",
+            "date": "2026-01-08T15:32:25.111Z",
+            "_id": "1767886345111"
+        }
+    ]
+}
